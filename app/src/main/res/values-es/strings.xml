@@ -31,13 +31,13 @@
     <string name="kilogramsToPounds">Kilogramos á libras</string>
     <string name="poundsToKilograms">Libras á Kilogramos</string>
     <string name="ouncesToPounds">Onzas á libras</string>
-    <string name="litersToOunces">Litros á onzas</string>
+    <string name="litersToOunces">Litros á onzas líquidas de EE. UU.</string>
     <string name="teaspoonsToTablespoon">Cucharadita á Cucharada</string>
-    <string name="tonsToPounds">Toneladas á libras</string>
+    <string name="tonsToPounds">Toneladas cortas de EE. UU. á libras</string>
     <string name="pecksToBushels">Pecks á los Bushels</string>
     <string name="hoursToDays">Horas á días</string>
     <string name="daysToWeeks">Días á semanas</string>
-    <string name="weeksToMonths">Semanas á Meses</string>
+    <string name="weeksToMonths">Semanas á Meses (promedio)</string>
     <string name="monthsToYears">Meses á años</string>
     <string name="decadesToYears">Décadas á años</string>
     <string name="centuriesToYears">Siglos á años</string>
@@ -56,4 +56,5 @@
     <string name="toSplit">á</string>
     <string name="aboutWelcome">Bienvenido a AppWareHouse</string>
     <string name="historyHeader">Disfruta esta aplicación</string>
+    <string name="invalidConversionInput">Introduce un número decimal finito.</string>
 </resources>

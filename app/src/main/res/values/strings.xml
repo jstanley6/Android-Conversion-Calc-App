@@ -30,13 +30,13 @@
     <string name="kilogramsToPounds">Kilograms to Pounds</string>
     <string name="poundsToKilograms">Pounds to Kilograms</string>
     <string name="ouncesToPounds">Ounces to Pounds</string>
-    <string name="litersToOunces">Liters to Ounces</string>
+    <string name="litersToOunces">Liters to US Fluid Ounces</string>
     <string name="teaspoonsToTablespoon">Teaspoon to Tablespoon</string>
-    <string name="tonsToPounds">Tons to Pounds</string>
+    <string name="tonsToPounds">US Short Tons to Pounds</string>
     <string name="pecksToBushels">Pecks to Bushels</string>
     <string name="hoursToDays">Hours to Days</string>
     <string name="daysToWeeks">Days to Weeks</string>
-    <string name="weeksToMonths">Weeks to Months</string>
+    <string name="weeksToMonths">Weeks to Months (average)</string>
     <string name="monthsToYears">Months to Years</string>
     <string name="decadesToYears">Decades to Years</string>
     <string name="centuriesToYears">Centuries to Years</string>
@@ -55,4 +55,5 @@
     <string name="toSplit">to</string>
     <string name="aboutWelcome">Welcome to AppWareHouse</string>
     <string name="historyHeader">Enjoy this Application</string>
+    <string name="invalidConversionInput">Enter a finite decimal number.</string>
 </resources>
